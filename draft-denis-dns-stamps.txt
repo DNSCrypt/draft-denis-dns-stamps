@@ -4,8 +4,8 @@
 
 Network Working Group                                           F. Denis
 Internet-Draft                                    Individual Contributor
-Intended status: Standards Track                       14 September 2026
-Expires: 18 March 2027
+Intended status: Standards Track                        27 December 2026
+Expires: 30 June 2027
 
 
                       The DNS Stamps Specification
@@ -26,10 +26,6 @@ Discussion Venues
 
    This note is to be removed before publishing as an RFC.
 
-   Discussion of this document takes place on the Domain Name System
-   Working Group mailing list (namedroppers@nic.ddn.mil), which is
-   archived at nicfs.nic.ddn.mil:~/namedroppers/*.Z.
-
    Source for this draft and an issue tracker can be found at
    https://github.com/DNSCrypt/draft-denis-dns-stamps.
 
@@ -48,7 +44,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 18 March 2027.
+   This Internet-Draft will expire on 30 June 2027.
 
 Copyright Notice
 
