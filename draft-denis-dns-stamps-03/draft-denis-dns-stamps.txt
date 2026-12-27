@@ -26,10 +26,6 @@ Discussion Venues
 
    This note is to be removed before publishing as an RFC.
 
-   Discussion of this document takes place on the Domain Name System
-   Working Group mailing list (namedroppers@nic.ddn.mil), which is
-   archived at nicfs.nic.ddn.mil:~/namedroppers/*.Z.
-
    Source for this draft and an issue tracker can be found at
    https://github.com/DNSCrypt/draft-denis-dns-stamps.
 
